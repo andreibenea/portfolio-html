@@ -69,6 +69,22 @@
                 Browse through the projects below to see the technologies I've worked with and the solutions I've built.
                 Each entry includes details about the tools and techniques used in its development.
             </div>
+            <div class="projects-title"><h4>Adtua <span class="projects-status">In development</span></h4></div>
+            <div class="projects-description">
+                Adtua is a digital out-of-home (DOOH) advertising marketplace. Broadcasters list venues and screens
+                with weekly time slots, advertisers find screens on a map and book campaigns, and a web-based player
+                runs the ads and reports each completed play. I work on a small team as the main backend contributor,
+                and I lead frontend development and releases, using AI-assisted development throughout. On the
+                backend (Node.js, Express, TypeScript, Supabase Postgres), I built the wallet and escrow system with a
+                broadcaster earnings ledger and refunds, race-proof booking creation that checks and reserves slot
+                capacity in a single database transaction, and the screen platform: device pairing, ad scheduling
+                and play tracking. Money and capacity logic runs in atomic PL/pgSQL functions. Every pull request
+                runs 500+ Jest and Supertest tests against a fresh Supabase stack in GitHub Actions, and Docker
+                deploys are gated on database migrations. On the frontend (React, TypeScript, Vite, TanStack Query,
+                Tailwind), I built the map-first dashboard, the player app and a Playwright end-to-end suite
+                covering the booking lifecycle and role-based visibility, and I defined the API contract between
+                frontend and backend.
+            </div>
             <div class="projects-title"><h4><a href="./projects/digital-recipe-book.html">Digital Recipe Book</a></h4>
             </div>
             <div class="projects-description">

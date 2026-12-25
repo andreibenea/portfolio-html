@@ -788,6 +788,17 @@ body.dark-mode .demo-info-content {
     padding-bottom: 1rem;
 }
 
+.projects-status {
+    margin-left: 0.5rem;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 0.7em;
+    font-weight: normal;
+    opacity: 0.7;
+    vertical-align: middle;
+}
+
 /* Stack labels/fields on small phones only */
 @media (max-width: 560px) {
     .about-work-description {
