@@ -3,7 +3,7 @@
 Personal developer portfolio built with **HTML, CSS, and vanilla JavaScript**.
 
 Live site:  
-https://andreibenea.github.io/portfolio-html/
+https://andreibenea.com/
 
 ---
 
